@@ -1,6 +1,6 @@
 # Things I do for entertainment (and learning)...
 
-This repository contains programs I create for fun and to practice my programming skills.
+This repository contains programs I create for fun and to practice my programming skills. Some of them are exercises from various websites (mostly [w3resources](https://www.w3resource.com)) or books.
 
 ## Note
 
